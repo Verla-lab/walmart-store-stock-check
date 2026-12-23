@@ -1,0 +1,5 @@
+snapshot,store,status,out_of_stock,insufficient,unknown
+2026-12-23,S01,ready,,,
+2026-12-23,S02,short,MUG,,
+2026-12-23,S03,unknown,,,TEA
+2026-12-23,S04,short,,MUG,TEA

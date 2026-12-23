@@ -1,0 +1,42 @@
+[
+  {
+    "snapshot": "2026-12-23",
+    "store": "S01",
+    "status": "ready",
+    "out_of_stock": [],
+    "insufficient": [],
+    "unknown": []
+  },
+  {
+    "snapshot": "2026-12-23",
+    "store": "S02",
+    "status": "short",
+    "out_of_stock": [
+      "MUG"
+    ],
+    "insufficient": [],
+    "unknown": []
+  },
+  {
+    "snapshot": "2026-12-23",
+    "store": "S03",
+    "status": "unknown",
+    "out_of_stock": [],
+    "insufficient": [],
+    "unknown": [
+      "TEA"
+    ]
+  },
+  {
+    "snapshot": "2026-12-23",
+    "store": "S04",
+    "status": "short",
+    "out_of_stock": [],
+    "insufficient": [
+      "MUG"
+    ],
+    "unknown": [
+      "TEA"
+    ]
+  }
+]

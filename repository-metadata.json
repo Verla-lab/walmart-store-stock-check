@@ -1,0 +1,18 @@
+{
+  "slug": "walmart-store-stock-check",
+  "proposed_owner": "Verla-lab",
+  "title": "How to Check Walmart Store Stock for an Entire Shopping List with Python",
+  "description": "Check which Walmart stores can fill a basket from authorized, normalized stock files. Export shortages and unknowns as CSV or JSON.",
+  "topics": [
+    "python",
+    "walmart",
+    "retail",
+    "inventory",
+    "csv",
+    "json",
+    "data-quality"
+  ],
+  "status": "engineering-review-pending",
+  "engineering_review": "pending",
+  "default_branch": "main"
+}
